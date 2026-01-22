@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>djamaabrend</title>
+  <meta name="description" content="Бренд занимается онлайн‑производством одежды с принтом. Производство спортивной одежды и принтов. ��оздаём под заказ под твой стиль." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="light">
+  <header class="site-header" id="siteHeader" role="banner">
+    <div class="header-inner wrap">
+      <div class="left">
+        <div class="bubble" aria-hidden="true">
+          <img class="bubble-img" src="./photo_2026-01-21_13-48-38.jpg" alt="vashbrend logo" onerror="this.style.display='none'">
+          <span class="bubble-initial"></span>
+        </div>
+
+        <div class="brand">
+          <div class="brand-name">DJAMAAT</div>
+          <div class="brand-sub"></div>
+        </div>
+      </div>
+
+      <nav class="nav desktop" aria-label="Основная навигация">
+        <a href="#hero">Главная</a>
+        <a href="#projects">Каталог</a>
+        <a href="#logos">FAQ</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#productionVideoSection">Производство</a>
+      </nav>
+
+      <div class="controls">
+        <button id="themeToggle" class="theme-toggle" aria-pressed="false" title="Переключить тему">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">Ночь</span>
+        </button>
+
+        <button id="burgerBtn" class="burger" aria-expanded="false" aria-controls="mobileMenu" title="Открыть меню">
+          <span class="burger-lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-inner wrap">
+      <nav class="mobile-nav" aria-label="Мобильная навигация">
+        <a class="mobile-link" href="#hero">Главная</a>
+        <a class="mobile-link" href="#projects">Каталог</a>
+        <a class="mobile-link" href="#logos">FAQ</a>
+        <a class="mobile-link" href="#about">О нас</a>
+        <a class="mobile-link" href="#contacts">Контакты</a>
+        <a class="mobile-link" href="#productionVideoSection">Производство</a>
+      </nav>
+
+      <div class="mobile-quick" aria-label="Быстрые ссылки">
+        <a class="mobile-quick-link" href="#contacts">Связаться</a>
+        <a class="mobile-quick-link" href="https://t.me/djamaabrend" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" class="site-main">
+    <!-- HERO -->
+  <section id="hero" class="full-section section-hero" data-section="1" aria-label="Главный экран">
+  <!-- Фоновое видео: замените src на ваш файл, poster — опционально -->
+  <video id="heroBgVideo" class="hero-bg-video" autoplay muted playsinline loop preload="auto" poster="./hero-poster.jpg">
+    <source src="./AQMqHVy_j2PYNjDY6vkiMB_LhSBSscsnn47eu9Be5IuKQ16N96z79Ln0_q_W6px.mp4" type="video/mp4">
+    <!-- если нужно — добавьте fallback-постер/картинку -->
+  </video>
+
+  <!-- Опциональный затемняющий слой (можно оставить пустым) -->
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <!-- Контент поверх видео -->
+  <div class="section-inner wrap hero-content">
+    <div class="hero-left">
+      <h1 class="hero-title">DJAMAAT</h1>
+      <p class="hero-sub">Бренд занимается онлайн‑производством одежды с принтом. Производство спортивной одежды и принтов. Создаём под заказ под твой стиль.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">Посмотреть каталог</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Вставьте этот блок туда, где нужно (после первого блока) -->
+<section class="dua-block" aria-label="Дуа — правая арабская надпись и перевод слева">
+  <div class="dua-inner wrap">
+    <div class="dua-translation" aria-hidden="false">
+      Нет силы и могущества, кроме как у Аллаха
+    </div>
+
+    <div class="dua-ar" dir="rtl" lang="ar" aria-hidden="false">
+      لا حول ولا قوة إلا بالله
+    </div>
+  </div>
+
+  <section class="partners-conveyor text-conveyor" aria-label="Партнёры — бегущая строка названий">
+  <div class="conveyor" role="list" aria-hidden="false">
+    <div class="conveyor-track" aria-hidden="true">
+      <div class="conveyor-group" role="presentation">
+        <div class="partner" role="listitem"><span class="partner-name">DJAMAAT</span></div>
+        <div class="partner" role="listitem"><span class="partner-name">DJAMAAT STUDIO</span></div>
+        <div class="partner" role="listitem"><span class="partner-name">DJAMAAT CO.</span></div>
+        <div class="partner" role="listitem"><span class="partner-name">DJAMAAT OFFICIAL</span></div>
+        <div class="partner" role="listitem"><span class="partner-name">DJAMAAT</span></div>
+      </div>
+
+      <!-- ВАЖНО: точная копия первой группы для бесшовности -->
+      <div class="conveyor-group" role="presentation" aria-hidden="true">
+        <div class="partner" role="listitem"><span class="partner-name">DJAMAAT</span></div>
+        <div class="partner" role="listitem"><span class="partner-name">DJAMAAT STUDIO</span></div>
+        <div class="partner" role="listitem"><span class="partner-name">DJAMAAT CO.</span></div>
+        <div class="partner" role="listitem"><span class="partner-name">DJAMAAT OFFICIAL</span></div>
+        <div class="partner" role="listitem"><span class="partner-name">DJAMAAT</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+</section>
+
+    <section id="projects" class="full-section section-beige" data-section="2">
+  <div class="section-inner wrap narrow">
+    <h2 class="section-title reveal">Каталог</h2>
+    <p class="section-desc reveal">Уникальные изделия под заказ — одежда с индивидуальными принтами.</p>
+
+    <div class="projects-grid">
+      <!-- Карточка 1: Футболка -->
+      <article class="project-card reveal" data-id="1" data-title="Футболка" data-desc="Качественная футболка с принтом. Сделаем под твой стиль." data-price="₽1 999">
+        <div class="card-carousel" tabindex="0" aria-label="Футболка — карусель изображений">
+          <div class="slides">
+            <div class="slide"><img src="./photo_2026-01-22_13-18-41.jpg" alt="Футболка - 1"></div>
+          </div>
+          <button class="carousel-prev" aria-label="Предыдущее">‹</button>
+          <button class="carousel-next" aria-label="Следующее">›</button>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Футболка</h3>
+            <p>Качественная футболка с принтом. Сделаем под твой стиль.</p>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="price-row">
+              <div class="price-old" data-old-price="2999">₽2 999</div>
+              <div class="price-now" data-new-price="1999">₽1 999</div>
+              <div class="price-save-badge"></div>
+              <button class="btn buy-btn" data-title="Футболка">Купить</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 2: Толстовка -->
+      <article class="project-card reveal" data-id="1" data-title="Футболка" data-desc="Качественная футболка с принтом. Сделаем под твой стиль.">
+  <div class="card-carousel" tabindex="0" aria-label="Футболка — карусель изображений">
+    <div class="slides">
+      <div class="slide"><img src="./photo_2026-01-22_13-19-28.jpg" alt="Футболка - 1"></div>
+      <div class="slide"><img src="./photo_2026-01-22_13-19-34.jpg" alt="Футболка - 1"></div>
+    </div>
+    <button class="carousel-prev">‹</button>
+    <button class="carousel-next">›</button>
+  </div>
+
+  <div class="proj-body">
+    <div class="proj-top">
+      <h3>Футболка</h3>
+      <p>Качественная футболка с принтом. Сделаем под твой стиль.</p>
+    </div>
+
+    <div class="proj-bottom">
+      <div class="price-row">
+        <div class="price-now" data-new-price="1999">₽1 999</div>
+        <div class="price-old" data-old-price="2999">₽2 999</div>
+        <div class="price-save-text"></div>
+      </div>
+      <button class="btn buy-btn" data-title="Футболка">Купить</button>
+    </div>
+  </div>
+</article>
+
+
+      <!-- Карточка 3: Футболка -->
+      <article class="project-card reveal" data-id="3" data-title="Футболка" data-desc="Качественная футболка с принтом. Сделаем под твой стиль." data-price="₽1 999">
+        <div class="card-carousel" tabindex="0" aria-label="Футболка — карусель изображений">
+          <div class="slides">
+            <div class="slide"><img src="./photo_2026-01-22_13-18-53.jpg" alt="Футболка - 1"></div>
+          </div>
+          <button class="carousel-prev" aria-label="Предыдущее">‹</button>
+          <button class="carousel-next" aria-label="Следующее">›</button>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Футболка</h3>
+            <p>Качественная футболка с принтом. Сделаем под твой стиль.</p>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="price-row">
+              <div class="price-old" data-old-price="2999">₽2 999</div>
+              <div class="price-now" data-new-price="1999">₽1 999</div>
+              <div class="price-save-badge"></div>
+              <button class="btn buy-btn" data-title="Футболка">Купить</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 4: Футболка -->
+      <article class="project-card reveal" data-id="4" data-title="Футболка" data-desc="Качественная футболка с принтом. Сделаем под твой стиль." data-price="₽1 999">
+        <div class="card-carousel" tabindex="0" aria-label="Футболка — карусель изображений">
+          <div class="slides">
+            <div class="slide"><img src="./photo_2026-01-22_13-18-59.jpg" alt="Футболка - 1"></div>
+          </div>
+          <button class="carousel-prev" aria-label="Предыдущее">‹</button>
+          <button class="carousel-next" aria-label="Следующее">›</button>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Футболка</h3>
+            <p>Качественная футболка с принтом. Сделаем под твой стиль.</p>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="price-row">
+              <div class="price-old" data-old-price="2999">₽2 999</div>
+              <div class="price-now" data-new-price="1999">₽1 999</div>
+              <div class="price-save-badge"></div>
+              <button class="btn buy-btn" data-title="Футболка">Купить</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 5: Футболка -->
+      <article class="project-card reveal" data-id="5" data-title="Футболка" data-desc="Качественная футболка с принтом. Сделаем под твой стиль." data-price="₽1 999">
+        <div class="card-carousel" tabindex="0" aria-label="Футболка — карусель изображений">
+          <div class="slides">
+            <div class="slide"><img src="./photo_2026-01-22_13-19-06.jpg" alt="Футболка - 1"></div>
+            <div class="slide"><img src="." alt="Футболка - 2"></div>
+          </div>
+          <button class="carousel-prev" aria-label="Предыдущее">‹</button>
+          <button class="carousel-next" aria-label="Следующее">›</button>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Футболка</h3>
+            <p>Качественная футболка с принтом. Сделаем под твой стиль.</p>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="price-row">
+              <div class="price-old" data-old-price="2999">₽2 999</div>
+              <div class="price-now" data-new-price="1999">₽1 999</div>
+              <div class="price-save-badge"></div>
+              <button class="btn buy-btn" data-title="Футболка">Купить</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 6: Футболка -->
+      <article class="project-card reveal" data-id="6" data-title="Футболка" data-desc="Качественная футболка с принтом. Сделаем под твой стиль." data-price="₽1 999">
+        <div class="card-carousel" tabindex="0" aria-label="Футболка — карусель изображений">
+          <div class="slides">
+            <div class="slide"><img src="./photo_2026-01-22_13-19-17.jpg" alt="Футболка - 1"></div>
+          </div>
+          <button class="carousel-prev" aria-label="Предыдущее">‹</button>
+          <button class="carousel-next" aria-label="Следующее">›</button>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Футболка</h3>
+            <p>Качественная футболка с принтом. Сделаем под твой стиль.</p>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="price-row">
+              <div class="price-old" data-old-price="2999">₽2 999</div>
+              <div class="price-now" data-new-price="1999">₽1 999</div>
+              <div class="price-save-badge"></div>
+              <button class="btn buy-btn" data-title="Футболка">Купить</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Карточка 7: Футболка -->
+      <article class="project-card reveal" data-id="7" data-title="Футболка" data-desc="Качественная футболка с принтом. Сделаем под твой стиль." data-price="₽1 999">
+        <div class="card-carousel" tabindex="0" aria-label="Футболка — карусель изображений">
+          <div class="slides">
+            <div class="slide"><img src="./photo_2026-01-22_13-19-23.jpg" alt="Футболка - 1"></div>
+          </div>
+          <button class="carousel-prev" aria-label="Предыдущее">‹</button>
+          <button class="carousel-next" aria-label="Следующее">›</button>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Футболка</h3>
+            <p>Качественная футболка с принтом. Сделаем под твой стиль.</p>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="price-row">
+              <div class="price-old" data-old-price="2999">₽2 999</div>
+              <div class="price-now" data-new-price="1999">₽1 999</div>
+              <div class="price-save-badge"></div>
+              <button class="btn buy-btn" data-title="Футболка">Купить</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+<article class="project-card reveal" data-id="7" data-title="Футболка" data-desc="Качественная футболка с принтом. Сделаем под твой стиль." data-price="₽1 999">
+        <div class="card-carousel" tabindex="0" aria-label="Футболка — карусель изображений">
+          <div class="slides">
+            <div class="slide"><img src="./334234.jpg" alt="Футболка - 1"></div>
+          </div>
+          <button class="carousel-prev" aria-label="Предыдущее">‹</button>
+          <button class="carousel-next" aria-label="Следующее">›</button>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Футболка</h3>
+            <p>Качественная футболка с принтом. Сделаем под твой стиль.</p>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="price-row">
+              <div class="price-old" data-old-price="2999">₽2 999</div>
+              <div class="price-now" data-new-price="1999">₽1 999</div>
+              <div class="price-save-badge"></div>
+              <button class="btn buy-btn" data-title="Футболка">Купить</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- production-video-section.html
+     Фрагмент секции — вставьте в нужное место страницы (после каталога).
+     Важно: в <source> укажите реальные пути к вашим файлам (те, что у вас возвращали в консоли).
+-->
+<section id="productionVideoSection" class="production-video-section" aria-label="Видео производства">
+  <video id="productionVideo"
+         class="production-video"
+         autoplay
+         muted
+         playsinline
+         preload="metadata"
+         loop
+         poster="/media/production-poster.jpg">
+    <source src="AQPm84j5teyExhWiG62X5IhHljfYUHFY_M4TKDssYkaAUMSwPTcIDYwuZtQ1zw_.mp4" type="video/mp4">
+    <source src="AQMqHVy_j2PYNjDY6vkiMB_LhSBSscsnn47eu9Be5IuKQ16N96z79Ln0_q_W6px.mp4" type="video/mp4">
+    Ваш браузер не поддерживает видео.
+  </video>
+
+  <div class="production-overlay" aria-hidden="true">
+    <div class="production-overlay-inner">
+      <h2>Наше производство</h2>
+      <p>Живой процесс — без перерыва</p>
+    </div>
+  </div>
+</section>
+
+    <!-- FAQ -->
+    <section id="logos" class="full-section section-white" data-section="4">
+      <div class="section-inner wrap">
+        <h2 class="section-title reveal">Часто задаваемые вопросы</h2>
+
+        <div class="faq" id="faq">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Как сделать заказ?<span class="faq-chevron" aria-hidden="true"></span></button>
+            <div class="faq-answer" hidden>Нажмите «Купить» — мы свяжемся с вами.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Какие материалы вы используете?<span class="faq-chevron" aria-hidden="true"></span></button>
+            <div class="faq-answer" hidden>Работаем с текстилем для одежды и современными технологиями печати принтов; производим спортивную одежду и принты под заказ.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Есть ли опт?<span class="faq-chevron" aria-hidden="true"></span></button>
+            <div class="faq-answer" hidden>Да, обсуждаем индивидуально.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Какие сроки?<span class="faq-chevron" aria-hidden="true"></span></button>
+            <div class="faq-answer" hidden>От 3 до 14 рабочих дней.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Индивидуальный дизайн?<span class="faq-chevron" aria-hidden="true"></span></button>
+            <div class="faq-answer" hidden>Да, принимаем индивидуальные заказы.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Второй блок — такой же стиль, как предыдущий -->
+<section class="dua-block" aria-label="Дуа — арабская надпись и перевод слева">
+  <div class="dua-inner wrap">
+    <div class="dua-translation" aria-hidden="false">
+      Поистине, в поминании Аллаха находят покой сердца
+      <span class="dua-ref">(13:28)</span>
+    </div>
+
+    <div class="dua-ar" dir="rtl" lang="ar" aria-hidden="false">
+      أَلَا بِذِكْرِ اللَّهِ تَظْمَئِنُ الْقُلُوبُ
+    </div>
+  </div>
+</section>
+
+    <!-- ABOUT -->
+    <section id="about" class="full-section section-neutral" data-section="5">
+      <div class="section-inner wrap narrow about-section">
+        <div class="about-content">
+          <h2 class="section-title reveal">О нас</h2>
+          <p class="lead reveal">Мастерская, объединяющая ремесло и дизайн.</p>
+          <div class="about-actions reveal">
+            <a class="btn primary" href="#contacts">Связаться</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts" class="full-section section-hero section-5" data-section="6">
+      <div class="section-inner wrap">
+        <div class="contacts-left reveal">
+          <h2 class="section-title">Контакты</h2>
+          <p class="section-desc">Пишите в удобном мессенджере.</p>
+        </div>
+        <div class="contacts-right reveal">
+          <a class="contact-pill" href="" target="_blank" rel="noopener">Telegram</a>
+          <a class="contact-pill" href="https://www.instagram.com/vashbrend_?igsh=MXdib3V0NnJnbGh3YQ==" target="_blank" rel="noopener">Instagram</a>
+          <a class="contact-pill" href="mailto:vashbrend@gmail.com">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap narrow foot-inner">
+      <a class="footer-link-to-tg" href="https://t.me/webstudioing" target="_blank" rel="noopener">
+        <small>Сделано в <span id="year"></span> web.studio.ing</small>
+      </a>
+    </div>
+  </footer>
+
+
+  <script>
+  // Резервный способ ставить на паузу/отключать анимацию на pointerenter/pointerleave
+  (function(){
+    const blocks = document.querySelectorAll('.text-conveyor');
+    blocks.forEach(block => {
+      const track = block.querySelector('.conveyor-track');
+      if(!track) return;
+      let rafId = null;
+      block.addEventListener('pointerenter', () => {
+        track.style.animationPlayState = 'paused';
+      }, {passive:true});
+      block.addEventListener('pointerleave', () => {
+        track.style.animationPlayState = '';
+        // если нужно принудительно перезапустить (кроссбраузер), можно:
+        // track.style.animation = 'none';
+        // void track.offsetWidth;
+        // track.style.animation = '';
+      }, {passive:true});
+      // также на фокус/blur для клавиатуры
+      block.addEventListener('focusin', () => track.style.animationPlayState = 'paused');
+      block.addEventListener('focusout', () => track.style.animationPlayState = '');
+    });
+  })();
+</script>
+  <script src="script.js"></script>
+</body>
+</html>
